@@ -1,0 +1,10 @@
+hostname: rancher.localhost
+
+replicas: 1
+
+# Traefik terminates HTTPS and forwards HTTP to Rancher.
+tls: external
+
+# The Rancher Ingress is managed separately in k8s/rancher-ingress.yaml.
+ingress:
+  enabled: false

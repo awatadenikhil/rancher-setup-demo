@@ -1,0 +1,22 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: rancher
+  namespace: cattle-system
+spec:
+  ingressClassName: traefik
+  tls:
+    - hosts:
+        - rancher.localhost
+      secretName: tls-rancher-ingress
+  rules:
+    - host: rancher.localhost
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: rancher
+                port:
+                  number: 80

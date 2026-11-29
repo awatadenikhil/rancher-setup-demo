@@ -1,0 +1,36 @@
+
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: timer
+
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: timer-deployment
+  namespace: timer
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: timer
+  template:
+    metadata:
+      labels:
+        app: timer
+    spec:
+      containers:
+        - name: timer
+          image: timelogger:1.0
+          imagePullPolicy: Never
+          env:
+            - name: TZ
+              value: Asia/Kolkata
+          resources:
+            requests:
+              memory: "64Mi"
+              cpu: "50m"
+            limits:
+              memory: "128Mi"
+              cpu: "200m"

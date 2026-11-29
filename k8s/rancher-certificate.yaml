@@ -1,0 +1,23 @@
+apiVersion: cert-manager.io/v1
+kind: Issuer
+metadata:
+  name: rancher-selfsigned
+  namespace: cattle-system
+spec:
+  selfSigned: {}
+---
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: rancher-ingress
+  namespace: cattle-system
+spec:
+  secretName: tls-rancher-ingress
+  duration: 2160h
+  renewBefore: 360h
+  dnsNames:
+    - rancher.localhost
+  issuerRef:
+    name: rancher-selfsigned
+    kind: Issuer
+    group: cert-manager.io

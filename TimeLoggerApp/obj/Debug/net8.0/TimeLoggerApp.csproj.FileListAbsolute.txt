@@ -1,0 +1,14 @@
+E:\kube\TimeLoggerApp\bin\Debug\net8.0\TimeLoggerApp.exe
+E:\kube\TimeLoggerApp\bin\Debug\net8.0\TimeLoggerApp.deps.json
+E:\kube\TimeLoggerApp\bin\Debug\net8.0\TimeLoggerApp.runtimeconfig.json
+E:\kube\TimeLoggerApp\bin\Debug\net8.0\TimeLoggerApp.dll
+E:\kube\TimeLoggerApp\bin\Debug\net8.0\TimeLoggerApp.pdb
+E:\kube\TimeLoggerApp\obj\Debug\net8.0\TimeLoggerApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\kube\TimeLoggerApp\obj\Debug\net8.0\TimeLoggerApp.AssemblyInfoInputs.cache
+E:\kube\TimeLoggerApp\obj\Debug\net8.0\TimeLoggerApp.AssemblyInfo.cs
+E:\kube\TimeLoggerApp\obj\Debug\net8.0\TimeLoggerApp.csproj.CoreCompileInputs.cache
+E:\kube\TimeLoggerApp\obj\Debug\net8.0\TimeLoggerApp.dll
+E:\kube\TimeLoggerApp\obj\Debug\net8.0\refint\TimeLoggerApp.dll
+E:\kube\TimeLoggerApp\obj\Debug\net8.0\TimeLoggerApp.pdb
+E:\kube\TimeLoggerApp\obj\Debug\net8.0\TimeLoggerApp.genruntimeconfig.cache
+E:\kube\TimeLoggerApp\obj\Debug\net8.0\ref\TimeLoggerApp.dll
